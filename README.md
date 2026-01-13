@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Multi-Scale Optical Flow and Tracking with Lucas-Kanade
 
 A comprehensive implementation of optical flow estimation using Lucas-Kanade method with multi-scale pyramidal refinement and inverse compositional tracking for robust motion estimation in video sequences.
@@ -367,6 +367,4 @@ Key parameters for optimal performance:
 - **Metrics**: Measure intima-media thickness (IMT) changes, flow-mediated dilation (FMD)
 
 ---
-=======
-# Multi-Scale-Optical-Flow-and-Tracking-with-Lucas-Kanade
->>>>>>> d9f3f6ab1ba02f103b3ced9396b8ac17de9efd90
+
